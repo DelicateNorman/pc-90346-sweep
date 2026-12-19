@@ -1,0 +1,17 @@
+No official checking program. Local checks only.
+
+python3 -I -B submission/identities.py
+Both signs, two corrections and negative controls; frequency roots and reflected strip: OK
+m 1 remaining fraction 1/2
+m 2 remaining fraction 3/8
+m 3 remaining fraction 5/16
+m 4 remaining fraction 35/128
+m 8 remaining fraction 6435/32768
+m 16 remaining fraction 300540195/2147483648
+m 32 remaining fraction 916312070471295267/9223372036854775808
+m 64 remaining fraction 11975573020964041433067793888190275875/170141183460469231731687303715884105728
+
+python3 -I -B submission/paths.py
+p 0.15 paths 6 max scaled discrepancy 0.000323
+p 1.6 paths 6 max scaled discrepancy 0.000213
+p 1.1 paths 6 max scaled discrepancy 0.000223
